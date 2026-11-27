@@ -115,3 +115,41 @@ h1,h2,h3{
 .cartaz-lateral{
     align-items: flex-start;
 }
+.secao{
+    margin-bottom: 96px;
+}
+.titulo-secao{
+    font-size: 64px;
+    margin-top: 32px;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.card{
+    background-color: var(--branco);
+    border: solid var(--tinta);
+    flex: 1 1 340px
+}
+.card .foto{
+    height: 170px;
+}
+.foto{
+    background-color: var(--concreto-escuro);
+}
+.foto-azul{
+    background-color: var(--caixa-dagua);
+}
+.foto-amarela{
+    background-color: var(--fita);
+}
+.foto-tinta{
+    background-color: var(--tinta);
+}
+.card-texto{
+    padding: 24px;
+}
+.card h3{
+    
+}
